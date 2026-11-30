@@ -28,7 +28,7 @@ const data: DegoogleCategory[] = [
         label: "Gmail",
         status: "done",
         replacement: "Mailbox.org",
-        notes: "Own domain, I might switch to Tuta/Proton later",
+        notes: "Own domain, though the process of switching takes a ton of time.",
       },
       {
         label: "Google Calendar",
@@ -45,8 +45,8 @@ const data: DegoogleCategory[] = [
       {
         label: "Google Drive",
         status: "done",
-        replacement: "OpenCloud",
-        notes: "Considering switch to Nextcloud for (working) weboffice",
+        replacement: "SeaFile",
+        notes: "NextCloud/OwnCloud/OpenCloud just weren't it. Either bloated or slow. SeaFile is quite nice.",
       },
       {
         label: "Google Authenticator",
@@ -76,21 +76,14 @@ const data: DegoogleCategory[] = [
         label: "Google Maps",
         status: "done",
         replacement: "Organic Maps",
-        notes: "OpenStreetMap-based",
-      },
-      {
-        label: "Google DNS (8.8.8.8)",
-        status: "partial",
-        replacement: "Cloudflare 1.1.1.1",
-        notes:
-          "Planning AdGuard Home on home server with Quad9 or NextDNS upstream",
+        notes: "OpenStreetMap-based. Also, Vela Maps seems pretty cool",
       },
       {
         label: "YouTube",
         status: "accepted",
         replacement: null,
         notes:
-          "No real alternative, might stick with Revanced or switch to an alternative front-end",
+          "No real alternative, I'll either stick with Revanced or switch to an alternative front-end",
       },
     ],
   },
@@ -110,23 +103,10 @@ const data: DegoogleCategory[] = [
         notes: "Deleted",
       },
       {
-        label: "Snapchat",
-        status: "done",
-        replacement: null,
-        notes: "Deleted",
-      },
-      {
         label: "WhatsApp",
         status: "partial",
         replacement: "Signal",
         notes: "Still dependent on WhatsApp, using Signal where contacts allow",
-      },
-      {
-        label: "Discord",
-        status: "accepted",
-        replacement: null,
-        notes:
-          "Primary social platform, I'm far too embedded to leave. Might try Matrix for new communities.",
       },
     ],
   },
@@ -150,20 +130,19 @@ const data: DegoogleCategory[] = [
         label: "Office",
         status: "done",
         replacement: "LibreOffice",
-        notes:
-          "Collabora in OpenCloud for weboffice not yet working, possible Nextcloud migration?",
+        notes: null,
       },
       {
         label: "LinkedIn",
-        status: "accepted",
+        status: "done",
         replacement: null,
         notes:
-          "The worst social media platform in existence. Basically a professional necessity? Even though I despise this platform",
+          "The worst social media platform in existence. If \"Fake it 'till you make it\" was an app. Anyway, what deleting LinkedIn taught me about b2b sales...",
       },
       {
         label: "GitHub",
         status: "todo",
-        replacement: "Codeberg",
+        replacement: "Possibly selfhosted, maybe Disroot?",
         notes: null,
       },
     ],
@@ -179,10 +158,9 @@ const data: DegoogleCategory[] = [
       },
       {
         label: "DNS",
-        status: "partial",
-        replacement: "AdGuard Home",
-        notes:
-          "Planning self-hosted AdGuard Home on home server. Upstream: Quad9 (9.9.9.9) or NextDNS",
+        status: "done",
+        replacement: "AdGuard DNS",
+        notes: null,
       },
       {
         label: "Web hosting",
@@ -193,15 +171,15 @@ const data: DegoogleCategory[] = [
       },
       {
         label: "VPN",
-        status: "done",
-        replacement: "ProtonVPN",
-        notes: "WireGuard also used for home server SSH access",
+        status: "todo",
+        replacement: null,
+        notes: "Was on Proton, but they seem to be going downhill as well. In need of a replacement",
       },
       {
         label: "Password manager",
         status: "done",
         replacement: "Bitwarden (hosted)",
-        notes: "Planning to self-host Vaultwarden",
+        notes: null,
       },
     ],
   },
@@ -213,6 +191,19 @@ const data: DegoogleCategory[] = [
         status: "done",
         replacement: null,
         notes: "Only had one for a project that I didn't finish. Never used it",
+      },
+      {
+        label: "Snapchat",
+        status: "done",
+        replacement: null,
+        notes: "Deleted",
+      },
+      {
+        label: "Discord",
+        status: "accepted",
+        replacement: null,
+        notes:
+          "Primary social platform, I'm far too embedded to leave. Using Matrix occasionally.",
       },
       {
         label: "Spotify",
